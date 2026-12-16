@@ -225,7 +225,6 @@ def _get_pipe(repo: str, progress=None) -> MageFlowPipeline:
     if not repo:
         raise gr.Error("No model specified.")
     if resident:
-        if repo not in _CACHE:_release_models()
         _CACHE.clear()
         _CACHE[repo]=MageFlowPipeline.from_pretrained(repo,device=DEVICE)
     elif repo not in _CACHE:
@@ -424,7 +423,7 @@ def build_ui():
                         e_out)
 
         with gr.Tab("Settings"):
-            gr.Markdown("### Models and GPU memory\nUse the selection in each image tab. Downloads come from the mage-flow-community mirror on Hugging Face. Each preset needs about 17 GB. Existing files are preserved and checked against the pinned manifest.")
+            gr.Markdown("### Models and GPU memory\nUse the selection in each image tab. Downloads come from the mage-flow-community mirror on Hugging Face. Each preset needs about 17 GB. Existing files are preserved and checked against the pinned manifest. When enough RAM is available the previous model can stay in system memory. Use Release models to clear it.")
             with gr.Row(elem_classes="mageflow-toolbar"):
                 t_download=gr.Button("Download / Check New-Image Model")
                 e_download=gr.Button("Download / Check Edit Model")

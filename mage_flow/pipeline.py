@@ -27,7 +27,7 @@ def _condition(fn):
     return resident.condition(fn) if resident else fn
 
 def _encode_stage(model,device):
-    if getattr(model,'phase_swap',False):
+    if getattr(model,'phase_swap',False) and not getattr(model,'_swap_text',False):
         model.transformer.to('cpu')
         if torch.cuda.is_available():torch.cuda.empty_cache()
         model.txt_enc.to(device)
@@ -790,11 +790,16 @@ def load_from_repo(repo_dir: str, device: str = "cuda") -> MageFlowModel:
         static_shift=tcfg.get("static_shift", 6.0),
         attn_type=os.environ.get("MAGEFLOW_ATTN_BACKEND", "flash2"),
     )
-    model = MageFlowModel(cfg)
     sd = load_file(_safe_subpath(repo_dir, "transformer", "diffusion_pytorch_model.safetensors"),
                    device="cpu")
-    model.transformer.load_state_dict(sd, strict=False, assign=True)
+    if resident:
+        model=resident.direct(MageFlowModel,cfg,sd)
+    else:
+        model=MageFlowModel(cfg)
+        model.transformer.load_state_dict(sd,strict=False,assign=True)
+    del sd
     model.phase_swap = str(device).startswith("cuda") and os.getenv("MAGEFLOW_OFFLOAD")=="1"
+    model._swap_text=bool(model.phase_swap and resident and not _content_filter_enabled())
     if model.phase_swap:
         model.to("cpu")
         model.vae.to(device)
