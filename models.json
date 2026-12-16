@@ -1,0 +1,866 @@
+[
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "model_index.json",
+    "path": "Mage-Flow-Turbo/model_index.json",
+    "size": 497,
+    "sha256": "d380701c58a36f8906cdae8388e166cffe2a9c08e24013bbdc691bcb16e7aa04"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "scheduler/scheduler_config.json",
+    "path": "Mage-Flow-Turbo/scheduler/scheduler_config.json",
+    "size": 169,
+    "sha256": "438fd8bcf254740e5d3f3e9800bbd9c571e342ab87885388d1505b7531c69c02"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/chat_template.json",
+    "path": "Mage-Flow-Turbo/text_encoder/chat_template.json",
+    "size": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/config.json",
+    "path": "Mage-Flow-Turbo/text_encoder/config.json",
+    "size": 1505,
+    "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/generation_config.json",
+    "path": "Mage-Flow-Turbo/text_encoder/generation_config.json",
+    "size": 269,
+    "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/merges.txt",
+    "path": "Mage-Flow-Turbo/text_encoder/merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/model-00001-of-00002.safetensors",
+    "path": "Mage-Flow-Turbo/text_encoder/model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/model-00002-of-00002.safetensors",
+    "path": "Mage-Flow-Turbo/text_encoder/model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/model.safetensors.index.json",
+    "path": "Mage-Flow-Turbo/text_encoder/model.safetensors.index.json",
+    "size": 64742,
+    "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/preprocessor_config.json",
+    "path": "Mage-Flow-Turbo/text_encoder/preprocessor_config.json",
+    "size": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/tokenizer.json",
+    "path": "Mage-Flow-Turbo/text_encoder/tokenizer.json",
+    "size": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/tokenizer_config.json",
+    "path": "Mage-Flow-Turbo/text_encoder/tokenizer_config.json",
+    "size": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/video_preprocessor_config.json",
+    "path": "Mage-Flow-Turbo/text_encoder/video_preprocessor_config.json",
+    "size": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "text_encoder/vocab.json",
+    "path": "Mage-Flow-Turbo/text_encoder/vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "transformer/config.json",
+    "path": "Mage-Flow-Turbo/transformer/config.json",
+    "size": 709,
+    "sha256": "8493c3b2722738c2a824ac82b1fd9c89fefb4e354fc88363207193db7fe702de"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "transformer/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Turbo/transformer/diffusion_pytorch_model.safetensors",
+    "size": 8231536760,
+    "sha256": "6df47df3d7efc9ebdad075b87b3e9e4f74d09dca672d592271788f0ee27ab97d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "vae/config.json",
+    "path": "Mage-Flow-Turbo/vae/config.json",
+    "size": 112,
+    "sha256": "abd124d603d6c6a03e9d0f2aa6d113b8c4afda0738400bdf2f99240aeaeaff76"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Turbo",
+    "revision": "65bb3500f0da9df6a41ec6383716fc02cf014773",
+    "filename": "vae/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Turbo/vae/diffusion_pytorch_model.safetensors",
+    "size": 345053056,
+    "sha256": "34e076dc1e8a15321e1e07be5111d59cf16dd10b804b7c7e20b4de29013427e0"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "model_index.json",
+    "path": "Mage-Flow-Edit-Turbo/model_index.json",
+    "size": 497,
+    "sha256": "d380701c58a36f8906cdae8388e166cffe2a9c08e24013bbdc691bcb16e7aa04"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "scheduler/scheduler_config.json",
+    "path": "Mage-Flow-Edit-Turbo/scheduler/scheduler_config.json",
+    "size": 169,
+    "sha256": "438fd8bcf254740e5d3f3e9800bbd9c571e342ab87885388d1505b7531c69c02"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/chat_template.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/chat_template.json",
+    "size": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/config.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/config.json",
+    "size": 1505,
+    "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/generation_config.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/generation_config.json",
+    "size": 269,
+    "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/merges.txt",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/model-00001-of-00002.safetensors",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/model-00002-of-00002.safetensors",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/model.safetensors.index.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/model.safetensors.index.json",
+    "size": 64742,
+    "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/preprocessor_config.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/preprocessor_config.json",
+    "size": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/tokenizer.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/tokenizer.json",
+    "size": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/tokenizer_config.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/tokenizer_config.json",
+    "size": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/video_preprocessor_config.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/video_preprocessor_config.json",
+    "size": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "text_encoder/vocab.json",
+    "path": "Mage-Flow-Edit-Turbo/text_encoder/vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "transformer/config.json",
+    "path": "Mage-Flow-Edit-Turbo/transformer/config.json",
+    "size": 709,
+    "sha256": "8493c3b2722738c2a824ac82b1fd9c89fefb4e354fc88363207193db7fe702de"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "transformer/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Edit-Turbo/transformer/diffusion_pytorch_model.safetensors",
+    "size": 8231536760,
+    "sha256": "29c3726ecd64afe149eef28af3e27b6b40de52646bfd16757a37da4b6fbcf288"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "vae/config.json",
+    "path": "Mage-Flow-Edit-Turbo/vae/config.json",
+    "size": 112,
+    "sha256": "abd124d603d6c6a03e9d0f2aa6d113b8c4afda0738400bdf2f99240aeaeaff76"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Turbo",
+    "revision": "66df6fa1aba5b40cd4120739134292eab9779da3",
+    "filename": "vae/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Edit-Turbo/vae/diffusion_pytorch_model.safetensors",
+    "size": 345053056,
+    "sha256": "34e076dc1e8a15321e1e07be5111d59cf16dd10b804b7c7e20b4de29013427e0"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "model_index.json",
+    "path": "Mage-Flow/model_index.json",
+    "size": 497,
+    "sha256": "d380701c58a36f8906cdae8388e166cffe2a9c08e24013bbdc691bcb16e7aa04"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "scheduler/scheduler_config.json",
+    "path": "Mage-Flow/scheduler/scheduler_config.json",
+    "size": 169,
+    "sha256": "438fd8bcf254740e5d3f3e9800bbd9c571e342ab87885388d1505b7531c69c02"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/chat_template.json",
+    "path": "Mage-Flow/text_encoder/chat_template.json",
+    "size": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/config.json",
+    "path": "Mage-Flow/text_encoder/config.json",
+    "size": 1505,
+    "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/generation_config.json",
+    "path": "Mage-Flow/text_encoder/generation_config.json",
+    "size": 269,
+    "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/merges.txt",
+    "path": "Mage-Flow/text_encoder/merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/model-00001-of-00002.safetensors",
+    "path": "Mage-Flow/text_encoder/model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/model-00002-of-00002.safetensors",
+    "path": "Mage-Flow/text_encoder/model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/model.safetensors.index.json",
+    "path": "Mage-Flow/text_encoder/model.safetensors.index.json",
+    "size": 64742,
+    "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/preprocessor_config.json",
+    "path": "Mage-Flow/text_encoder/preprocessor_config.json",
+    "size": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/tokenizer.json",
+    "path": "Mage-Flow/text_encoder/tokenizer.json",
+    "size": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/tokenizer_config.json",
+    "path": "Mage-Flow/text_encoder/tokenizer_config.json",
+    "size": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/video_preprocessor_config.json",
+    "path": "Mage-Flow/text_encoder/video_preprocessor_config.json",
+    "size": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "text_encoder/vocab.json",
+    "path": "Mage-Flow/text_encoder/vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "transformer/config.json",
+    "path": "Mage-Flow/transformer/config.json",
+    "size": 709,
+    "sha256": "8493c3b2722738c2a824ac82b1fd9c89fefb4e354fc88363207193db7fe702de"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "transformer/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow/transformer/diffusion_pytorch_model.safetensors",
+    "size": 8231536784,
+    "sha256": "04431abbc3acd1a5b86a7f77269f8e77e05a6cac3b21f35e1aef7493f6ab4934"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "vae/config.json",
+    "path": "Mage-Flow/vae/config.json",
+    "size": 112,
+    "sha256": "abd124d603d6c6a03e9d0f2aa6d113b8c4afda0738400bdf2f99240aeaeaff76"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow",
+    "revision": "5edf242ad658cb85050ee077c6629d59e5388fe7",
+    "filename": "vae/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow/vae/diffusion_pytorch_model.safetensors",
+    "size": 345053056,
+    "sha256": "34e076dc1e8a15321e1e07be5111d59cf16dd10b804b7c7e20b4de29013427e0"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "model_index.json",
+    "path": "Mage-Flow-Base/model_index.json",
+    "size": 497,
+    "sha256": "d380701c58a36f8906cdae8388e166cffe2a9c08e24013bbdc691bcb16e7aa04"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "scheduler/scheduler_config.json",
+    "path": "Mage-Flow-Base/scheduler/scheduler_config.json",
+    "size": 169,
+    "sha256": "438fd8bcf254740e5d3f3e9800bbd9c571e342ab87885388d1505b7531c69c02"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/chat_template.json",
+    "path": "Mage-Flow-Base/text_encoder/chat_template.json",
+    "size": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/config.json",
+    "path": "Mage-Flow-Base/text_encoder/config.json",
+    "size": 1505,
+    "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/generation_config.json",
+    "path": "Mage-Flow-Base/text_encoder/generation_config.json",
+    "size": 269,
+    "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/merges.txt",
+    "path": "Mage-Flow-Base/text_encoder/merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/model-00001-of-00002.safetensors",
+    "path": "Mage-Flow-Base/text_encoder/model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/model-00002-of-00002.safetensors",
+    "path": "Mage-Flow-Base/text_encoder/model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/model.safetensors.index.json",
+    "path": "Mage-Flow-Base/text_encoder/model.safetensors.index.json",
+    "size": 64742,
+    "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/preprocessor_config.json",
+    "path": "Mage-Flow-Base/text_encoder/preprocessor_config.json",
+    "size": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/tokenizer.json",
+    "path": "Mage-Flow-Base/text_encoder/tokenizer.json",
+    "size": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/tokenizer_config.json",
+    "path": "Mage-Flow-Base/text_encoder/tokenizer_config.json",
+    "size": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/video_preprocessor_config.json",
+    "path": "Mage-Flow-Base/text_encoder/video_preprocessor_config.json",
+    "size": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "text_encoder/vocab.json",
+    "path": "Mage-Flow-Base/text_encoder/vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "transformer/config.json",
+    "path": "Mage-Flow-Base/transformer/config.json",
+    "size": 709,
+    "sha256": "8493c3b2722738c2a824ac82b1fd9c89fefb4e354fc88363207193db7fe702de"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "transformer/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Base/transformer/diffusion_pytorch_model.safetensors",
+    "size": 8231536784,
+    "sha256": "689b8aa28b5736cd47e038115cc49a02d18cfa3715ebe5b66555d89a1bfd9524"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "vae/config.json",
+    "path": "Mage-Flow-Base/vae/config.json",
+    "size": 112,
+    "sha256": "abd124d603d6c6a03e9d0f2aa6d113b8c4afda0738400bdf2f99240aeaeaff76"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Base",
+    "revision": "58e42a3833c8bfd70a9bed97bf3c475bdb209d57",
+    "filename": "vae/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Base/vae/diffusion_pytorch_model.safetensors",
+    "size": 345053056,
+    "sha256": "34e076dc1e8a15321e1e07be5111d59cf16dd10b804b7c7e20b4de29013427e0"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "model_index.json",
+    "path": "Mage-Flow-Edit/model_index.json",
+    "size": 497,
+    "sha256": "d380701c58a36f8906cdae8388e166cffe2a9c08e24013bbdc691bcb16e7aa04"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "scheduler/scheduler_config.json",
+    "path": "Mage-Flow-Edit/scheduler/scheduler_config.json",
+    "size": 169,
+    "sha256": "438fd8bcf254740e5d3f3e9800bbd9c571e342ab87885388d1505b7531c69c02"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/chat_template.json",
+    "path": "Mage-Flow-Edit/text_encoder/chat_template.json",
+    "size": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/config.json",
+    "path": "Mage-Flow-Edit/text_encoder/config.json",
+    "size": 1505,
+    "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/generation_config.json",
+    "path": "Mage-Flow-Edit/text_encoder/generation_config.json",
+    "size": 269,
+    "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/merges.txt",
+    "path": "Mage-Flow-Edit/text_encoder/merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/model-00001-of-00002.safetensors",
+    "path": "Mage-Flow-Edit/text_encoder/model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/model-00002-of-00002.safetensors",
+    "path": "Mage-Flow-Edit/text_encoder/model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/model.safetensors.index.json",
+    "path": "Mage-Flow-Edit/text_encoder/model.safetensors.index.json",
+    "size": 64742,
+    "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/preprocessor_config.json",
+    "path": "Mage-Flow-Edit/text_encoder/preprocessor_config.json",
+    "size": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/tokenizer.json",
+    "path": "Mage-Flow-Edit/text_encoder/tokenizer.json",
+    "size": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/tokenizer_config.json",
+    "path": "Mage-Flow-Edit/text_encoder/tokenizer_config.json",
+    "size": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/video_preprocessor_config.json",
+    "path": "Mage-Flow-Edit/text_encoder/video_preprocessor_config.json",
+    "size": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "text_encoder/vocab.json",
+    "path": "Mage-Flow-Edit/text_encoder/vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "transformer/config.json",
+    "path": "Mage-Flow-Edit/transformer/config.json",
+    "size": 709,
+    "sha256": "8493c3b2722738c2a824ac82b1fd9c89fefb4e354fc88363207193db7fe702de"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "transformer/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Edit/transformer/diffusion_pytorch_model.safetensors",
+    "size": 8231536784,
+    "sha256": "09cee4afa95239d850af02c9b1c006bffc71dca4a984a2a1f56edff9282d53d3"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "vae/config.json",
+    "path": "Mage-Flow-Edit/vae/config.json",
+    "size": 112,
+    "sha256": "abd124d603d6c6a03e9d0f2aa6d113b8c4afda0738400bdf2f99240aeaeaff76"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit",
+    "revision": "fd7119d80fff2e5be21178edf2a93877955540b9",
+    "filename": "vae/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Edit/vae/diffusion_pytorch_model.safetensors",
+    "size": 345053056,
+    "sha256": "34e076dc1e8a15321e1e07be5111d59cf16dd10b804b7c7e20b4de29013427e0"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "model_index.json",
+    "path": "Mage-Flow-Edit-Base/model_index.json",
+    "size": 497,
+    "sha256": "d380701c58a36f8906cdae8388e166cffe2a9c08e24013bbdc691bcb16e7aa04"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "scheduler/scheduler_config.json",
+    "path": "Mage-Flow-Edit-Base/scheduler/scheduler_config.json",
+    "size": 169,
+    "sha256": "438fd8bcf254740e5d3f3e9800bbd9c571e342ab87885388d1505b7531c69c02"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/chat_template.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/chat_template.json",
+    "size": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/config.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/config.json",
+    "size": 1505,
+    "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/generation_config.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/generation_config.json",
+    "size": 269,
+    "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/merges.txt",
+    "path": "Mage-Flow-Edit-Base/text_encoder/merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/model-00001-of-00002.safetensors",
+    "path": "Mage-Flow-Edit-Base/text_encoder/model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/model-00002-of-00002.safetensors",
+    "path": "Mage-Flow-Edit-Base/text_encoder/model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/model.safetensors.index.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/model.safetensors.index.json",
+    "size": 64742,
+    "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/preprocessor_config.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/preprocessor_config.json",
+    "size": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/tokenizer.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/tokenizer.json",
+    "size": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/tokenizer_config.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/tokenizer_config.json",
+    "size": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/video_preprocessor_config.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/video_preprocessor_config.json",
+    "size": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "text_encoder/vocab.json",
+    "path": "Mage-Flow-Edit-Base/text_encoder/vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "transformer/config.json",
+    "path": "Mage-Flow-Edit-Base/transformer/config.json",
+    "size": 709,
+    "sha256": "8493c3b2722738c2a824ac82b1fd9c89fefb4e354fc88363207193db7fe702de"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "transformer/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Edit-Base/transformer/diffusion_pytorch_model.safetensors",
+    "size": 8231536784,
+    "sha256": "9d93faa75963ba4a2ef1b64bed4fe94c2554b82e8f3fb2dbb267604a634d450d"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "vae/config.json",
+    "path": "Mage-Flow-Edit-Base/vae/config.json",
+    "size": 112,
+    "sha256": "abd124d603d6c6a03e9d0f2aa6d113b8c4afda0738400bdf2f99240aeaeaff76"
+  },
+  {
+    "repo": "mage-flow-community/Mage-Flow-Edit-Base",
+    "revision": "6883a38b33f11d67d42e84554fecf0621b3f70f1",
+    "filename": "vae/diffusion_pytorch_model.safetensors",
+    "path": "Mage-Flow-Edit-Base/vae/diffusion_pytorch_model.safetensors",
+    "size": 345053056,
+    "sha256": "34e076dc1e8a15321e1e07be5111d59cf16dd10b804b7c7e20b4de29013427e0"
+  }
+]
